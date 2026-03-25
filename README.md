@@ -30,7 +30,7 @@ Meu objetivo é desenvolver habilidades tecnológicas e criar projetos que contr
 
 Aqui estão alguns projetos que desenvolvi durante meus estudos:
 
-  Projeto 1 – [[Nome do Projeto] ](https://colab.research.google.com/drive/1pPr0ZMEHrZjQSmn5I-KuiroeEhC3le8L?usp=sharing) 
+  Projeto 1 – [[Google Colab] ](https://colab.research.google.com/drive/1pPr0ZMEHrZjQSmn5I-KuiroeEhC3le8L?usp=sharing) 
   Projeto 2 – [Nome do Projeto]  
   Projeto 3 – [Nome do Projeto]  
 
